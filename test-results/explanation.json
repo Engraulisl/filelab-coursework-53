@@ -1,0 +1,45 @@
+{
+  "requirements": [
+    {
+      "component": "X",
+      "gross": 14,
+      "stock": 10,
+      "net": 4
+    },
+    {
+      "component": "Y",
+      "gross": 4,
+      "stock": 1,
+      "net": 3
+    }
+  ],
+  "contributions": [
+    {
+      "component": "X",
+      "path": [
+        "P",
+        "A",
+        "X"
+      ],
+      "quantity": 12
+    },
+    {
+      "component": "X",
+      "path": [
+        "P",
+        "B",
+        "X"
+      ],
+      "quantity": 2
+    },
+    {
+      "component": "Y",
+      "path": [
+        "P",
+        "B",
+        "Y"
+      ],
+      "quantity": 4
+    }
+  ]
+}

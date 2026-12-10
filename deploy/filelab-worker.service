@@ -1,0 +1,16 @@
+[Unit]
+Description=FileLab Background Worker
+After=network.target
+
+[Service]
+Type=simple
+User=engraulis
+Group=engraulis
+WorkingDirectory=/home/engraulis/filelab
+ExecStart=/usr/local/bin/node /home/engraulis/filelab/worker.mjs
+Environment=NODE_ENV=production
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

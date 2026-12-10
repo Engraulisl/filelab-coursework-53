@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FileLab — Расчёт потребности</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="brand">FILELAB | ТЕМА № 53</div>
+            <h1>Расчёт потребности по составу изделия</h1>
+            <p>Автоматизированный расчёт потребности в комплектующих</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="panel">
+            <h2>Новое задание</h2>
+            <p>Загрузите три исходных файла в формате CSV.</p>
+
+            <form id="job-form">
+                <label for="bom">Состав изделия (bom.csv)</label>
+                <input type="file" id="bom" accept=".csv" required>
+                <small>Структура изделия и количество компонентов.</small>
+
+                <label for="orders">Производственные заказы (orders.csv)</label>
+                <input type="file" id="orders" accept=".csv" required>
+                <small>Перечень изделий и объём производства.</small>
+
+                <label for="stock">Складские остатки (stock.csv)</label>
+                <input type="file" id="stock" accept=".csv" required>
+                <small>Количество доступных комплектующих.</small>
+
+                <button type="submit" id="submit-button">
+                    Выполнить расчёт
+                </button>
+            </form>
+
+            <p id="message" role="status"></p>
+        </section>
+
+        <section class="panel">
+            <h2>История заданий</h2>
+            <div id="jobs">
+                Загрузка заданий...
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>О системе</h2>
+            <p>
+                Система выполняет многоуровневый расчёт
+                потребности в компонентах изделия
+                с учётом складских остатков.
+            </p>
+            <p>
+                Результаты предоставляются в форматах CSV и JSON.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        FileLab — Курсовая работа | Тема № 53
+    </footer>
+</body>
+</html>

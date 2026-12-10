@@ -1,0 +1,17 @@
+[Unit]
+Description=FileLab API Server
+After=network.target
+
+[Service]
+Type=simple
+User=engraulis
+Group=engraulis
+WorkingDirectory=/home/engraulis/filelab
+ExecStart=/usr/local/bin/node /home/engraulis/filelab/server.mjs
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,24 @@
+{
+  "name": "filelab",
+  "version": "1.0.0",
+  "description": "Расчёт потребности по составу изделия",
+  "main": "server.mjs",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "node server.mjs",
+    "worker": "node worker.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "csv-parse": "7.0.3",
+    "csv-stringify": "^6.9.0",
+    "express": "^5.3.0",
+    "multer": "^2.5.0"
+  }
+}
